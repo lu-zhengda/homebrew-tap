@@ -1,6 +1,6 @@
 cask "fold" do
-  version "3.1.0"
-  sha256 "d1911494ea6a7598fc5494047a12a257b6bcdf2b78ab9bec89568f94e09d7e94"
+  version "3.1.1"
+  sha256 "6950829320cc5241b741de1628bc361837e6a8e4f730da02db88f6e849e89bc8"
 
   url "https://github.com/lu-zhengda/fold/releases/download/v#{version}/Fold-#{version}.dmg"
   name "Fold"
