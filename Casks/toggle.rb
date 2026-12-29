@@ -1,6 +1,6 @@
 cask "toggle" do
-  version "1.8.2"
-  sha256 "89d1a4ff98d30d78e8cb932a8df36954c84f0b7e3b8e4d1927a91b43d2b1aeba"
+  version "1.8.3"
+  sha256 "cf20cbbdf891200b80fa75f4caeeadb695bb970c24875f6b1560b2e2a57063ef"
 
   url "https://github.com/lu-zhengda/toggle/releases/download/v#{version}/Toggle-#{version}.dmg"
   name "Toggle"
