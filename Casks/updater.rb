@@ -9,10 +9,10 @@ cask "updater" do
   end
   app "Updater.app"
 
-  version "0.28.1"
+  version "0.28.2"
 
   on_macos do
-    sha256 "13d54131fd9107b81d356effec509f23a591e69e8966d4381459bd4052d71ec9"
+    sha256 "9bbac1ec681fc19897cf05845369cd84cd290cdd2e56993ea79ab8aa26811536"
     url "https://github.com/lu-zhengda/updater/releases/download/v#{version}/updater_#{version}_darwin.tar.gz"
   end
 
